@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WebApp Control Panel</title>
+    <title>Welcome - WebApp Control Panel</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
@@ -28,6 +28,7 @@
             min-height: 100vh;
             font-family: 'Manrope', system-ui, -apple-system, sans-serif;
             color: var(--text);
+            /* Issue: Basic CSS styling (background color) */
             background: radial-gradient(1200px at 15% 20%, rgba(34, 197, 94, 0.18), transparent 50%),
                         radial-gradient(1000px at 90% 10%, rgba(245, 158, 11, 0.15), transparent 45%),
                         linear-gradient(135deg, #0b1324, #0f172a 55%, #0b162e);
@@ -310,57 +311,52 @@
             <section class="panel">
                 <div class="hero">
                     <div class="hero-text">
-                        <p style="color: var(--accent); font-weight: 700; margin: 0 0 4px;">Today’s snapshot</p>
-                        <h1>A simple interface built for productive teams</h1>
-                        <p>Capture tasks quickly, track progress, and keep everyone aligned. This panel is modern, fast, and mobile-friendly.</p>
+                        <p style="color: var(--accent); font-weight: 700; margin: 0 0 4px;">Welcome Yasmin!</p>
+                        <h1>Welcome to Your Dashboard</h1>
+                        <p>This is a simple web application for SE3317 lesson 3.</p>
+                        
                         <div class="chips">
-                            <div class="chip">Live status</div>
-                            <div class="chip">Shared workspace</div>
-                            <div class="chip">Prioritization</div>
+                            <div class="chip">SE3317 Course</div>
+                            <div class="chip">Lesson 3</div>
+                            <div class="chip">JSP Basics</div>
                         </div>
+                        
                         <div class="stats">
                             <div class="stat">
-                                <div class="label">Active projects</div>
-                                <div class="value">12</div>
-                                <div class="trend">+3 this week</div>
+                                <div class="label">Course ID</div>
+                                <div class="value">SE3317</div>
+                                <div class="trend">Software Eng.</div>
                             </div>
                             <div class="stat">
-                                <div class="label">Tasks completed</div>
-                                <div class="value">248</div>
-                                <div class="trend" style="color: var(--accent-2);">87% success</div>
+                                <div class="label">Lesson</div>
+                                <div class="value">#3</div>
+                                <div class="trend" style="color: var(--accent-2);">In Progress</div>
                             </div>
                             <div class="stat">
-                                <div class="label">Pending approvals</div>
-                                <div class="value">5</div>
-                                <div class="trend">2 critical</div>
+                                <div class="label">Status</div>
+                                <div class="value">Live</div>
+                                <div class="trend">Connected</div>
                             </div>
                         </div>
                     </div>
                     <div class="card" style="height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
                         <div>
-                            <h3>Live feed</h3>
-                            <p>Items added in last 24h: 18</p>
+                            <h3>Activity Feed</h3>
+                            <p>System updates for lesson 3</p>
                         </div>
                         <div class="timeline">
                             <div class="timeline-item">
-                                <div class="badge">09:40</div>
+                                <div class="badge">INFO</div>
                                 <div>
-                                    <strong>UI Kit updated</strong>
-                                    <div class="note">Figma sync completed successfully.</div>
+                                    <strong>JSP Initialized</strong>
+                                    <div class="note">Server is running on Tomcat.</div>
                                 </div>
                             </div>
                             <div class="timeline-item">
-                                <div class="badge">11:15</div>
+                                <div class="badge" style="background: var(--accent-2);">TASK</div>
                                 <div>
-                                    <strong>API v2 beta</strong>
-                                    <div class="note">Performance tests are 12% faster.</div>
-                                </div>
-                            </div>
-                            <div class="timeline-item">
-                                <div class="badge">14:05</div>
-                                <div>
-                                    <strong>Mobile release</strong>
-                                    <div class="note">Submitted to iOS and Android stores.</div>
+                                    <strong>CSS Applied</strong>
+                                    <div class="note">Modern styling added to index.jsp.</div>
                                 </div>
                             </div>
                         </div>
@@ -369,56 +365,38 @@
 
                 <div style="margin-top: 18px; display: grid; gap: 14px;">
                     <div class="quick-actions">
-                        <div class="action-btn">New task <span>→</span></div>
-                        <div class="action-btn">Add meeting <span>→</span></div>
-                        <div class="action-btn">Invite team <span>→</span></div>
-                        <div class="action-btn">Upload file <span>→</span></div>
+                        <div class="action-btn">View Lesson <span>→</span></div>
+                        <div class="action-btn">Open Project <span>→</span></div>
+                        <div class="action-btn">Team Chat <span>→</span></div>
+                        <div class="action-btn">Help Docs <span>→</span></div>
                     </div>
                 </div>
             </section>
 
             <aside class="side">
                 <div class="panel">
+                    <h3 style="margin: 0 0 12px; font-size: 16px;">Learning Progress</h3>
                     <div class="list">
                         <div class="list-item">
                             <div>
-                                <strong>Payment integration</strong>
-                                <span>Stripe / iyzico</span>
+                                <strong>HTML Basics</strong>
+                                <span>Structure & Tags</span>
                             </div>
-                            <div class="progress">72%</div>
+                            <div class="progress">100%</div>
                         </div>
                         <div class="list-item">
                             <div>
-                                <strong>Notification hub</strong>
-                                <span>Push & email</span>
+                                <strong>CSS Styling</strong>
+                                <span>Flexbox & Grids</span>
                             </div>
-                            <div class="progress">54%</div>
+                            <div class="progress">85%</div>
                         </div>
                         <div class="list-item">
                             <div>
-                                <strong>Analytics dashboard</strong>
-                                <span>GA4 + custom events</span>
+                                <strong>JSP Integration</strong>
+                                <span>Java Server Pages</span>
                             </div>
-                            <div class="progress">36%</div>
-                        </div>
-                    </div>
-                </div>
-                <div class="panel">
-                    <h3 style="margin: 6px 0 12px;">Calendar</h3>
-                    <div class="list">
-                        <div class="list-item">
-                            <div>
-                                <strong>Sprint Planning</strong>
-                                <span>15 Feb 10:00</span>
-                            </div>
-                            <div class="badge" style="padding: 6px 12px;">Online</div>
-                        </div>
-                        <div class="list-item">
-                            <div>
-                                <strong>Customer Demo</strong>
-                                <span>17 Feb 14:30</span>
-                            </div>
-                            <div class="badge" style="padding: 6px 12px; background: linear-gradient(135deg, var(--accent-2), #d97706);">On-site</div>
+                            <div class="progress">40%</div>
                         </div>
                     </div>
                 </div>
